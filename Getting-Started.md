@@ -5,7 +5,9 @@ SimpleBot is an easy to use, algorithmic trading solution for the coinbase pro e
 
 # Where can I get it?
 Currently, communication is being done via reddit direct messages,
+
 [my profile](https://www.reddit.com/user/mr-highball) - DM me that you're interested and any questions you may have that don't fall under [Issues & Bugs](https://github.com/mr-highball/simplebot-support/wiki/Issues-&-Bugs)
+
 [original post](https://www.reddit.com/r/LitecoinMarkets/comments/gl724o/nononsense_algorithmic_trading/)
 
 This however change in the future, but is the way it is being done right now due to this being in "trial run" phase
