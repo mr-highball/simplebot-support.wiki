@@ -1,1 +1,3 @@
-tbd
+Features need to be reported [here](https://github.com/mr-highball/simplebot-support/issues). Using Github's builtin issue tracking, transparency can be maintained and community dialog can help evolve a simple idea, to something really great.
+
+Additionally, tracking of selected features can be found on the [project page](https://github.com/mr-highball/simplebot-support/projects/2). This page has a kanban board showing all selected features and the progress made on them.
