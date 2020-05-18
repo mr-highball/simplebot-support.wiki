@@ -1,0 +1,3 @@
+Issues and Bugs need to be reported [here](https://github.com/mr-highball/simplebot-support/issues). Using Github's builtin issue tracking, transparency can be maintained and you'll likely get responses from other users speeding along resolution time.
+
+Additionally, tracking of confirmed bugs can be found on the [project page](https://github.com/mr-highball/simplebot-support/projects/1). This page has a kanban board showing confirmed bugs and their progress to getting resolved.
