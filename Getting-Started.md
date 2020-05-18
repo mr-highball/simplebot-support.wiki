@@ -10,9 +10,9 @@ https://www.reddit.com/r/LitecoinMarkets/comments/gl724o/nononsense_algorithmic_
 This will however change in the future, but is the way it is right now due to this being in "trial run" phase
 
 # Wiki QuickLinks
-* [License](https://github.com/mr-highball/simplebot-support/wiki)
-* [Software Overview](https://github.com/mr-highball/simplebot-support/wiki)
-* [Security](https://github.com/mr-highball/simplebot-support/wiki)
-* [BackTesting / Past Performance](https://github.com/mr-highball/simplebot-support/wiki)
-* [Issues / Bugs](https://github.com/mr-highball/simplebot-support/wiki)
-* [Feature Requests](https://github.com/mr-highball/simplebot-support/wiki)
+* [License](https://github.com/mr-highball/simplebot-support/wiki/License)
+* [Software Overview](https://github.com/mr-highball/simplebot-support/wiki/Software-Overview)
+* [Security](https://github.com/mr-highball/simplebot-support/wiki/Security)
+* [BackTesting / Past Performance](https://github.com/mr-highball/simplebot-support/wiki/Backtesting---Past-Performance)
+* [Issues / Bugs](https://github.com/mr-highball/simplebot-support/wiki/Issues---Bugs)
+* [Feature Requests](https://github.com/mr-highball/simplebot-support/wiki/Feature-Requests)
