@@ -14,5 +14,5 @@ This will however change in the future, but is the way it is right now due to th
 * [Software Overview](https://github.com/mr-highball/simplebot-support/wiki/Software-Overview)
 * [Security](https://github.com/mr-highball/simplebot-support/wiki/Security)
 * [BackTesting / Past Performance](https://github.com/mr-highball/simplebot-support/wiki/Backtesting---Past-Performance)
-* [Issues / Bugs](https://github.com/mr-highball/simplebot-support/wiki/Issues---Bugs)
+* [Issues / Bugs](https://github.com/mr-highball/simplebot-support/wiki/Issues-&-Bugs)
 * [Feature Requests](https://github.com/mr-highball/simplebot-support/wiki/Feature-Requests)
