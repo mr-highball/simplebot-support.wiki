@@ -15,4 +15,4 @@ check the releases page on this repo for the latest builds
 * [Feature Requests](https://github.com/mr-highball/simplebot-support/wiki/Feature-Requests)
 
 
-** at the time of writing only windows has been tested and released, but the app can be build from [source](https://github.com/mr-highball/DelilahV2) to whatever environment you're running
+** at the time of writing only windows has been tested and released, but the app can be built from [source](https://github.com/mr-highball/DelilahV2) to whatever environment you're running
